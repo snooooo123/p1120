@@ -10,6 +10,6 @@ import lombok.extern.slf4j.Slf4j;
 public class UserController {
 	@GetMapping("/user/home")
 	public String home () {				
-		return "home";
+		return "/user/home";
 	}
 }
